@@ -19,13 +19,14 @@
         left: -100%;
         width: 100%;
         height: calc(100vh - 70px);
-        background-color: var(--color-white);
+        background-color: var(--color-dark-bg);
         flex-direction: column;
         justify-content: flex-start;
         padding: var(--spacing-lg);
         gap: var(--spacing-sm);
         transition: var(--transition-normal);
-        box-shadow: var(--shadow-lg);
+        box-shadow: 0 4px 30px rgba(0, 0, 0, 0.9);
+        border-left: 1px solid rgba(212, 175, 55, 0.2);
     }
 
     .nav-list.active {
